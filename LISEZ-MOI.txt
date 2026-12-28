@@ -1,0 +1,4 @@
+Site de présentation Veilleuse (plusieurs pages)
+Envoyez TOUT le contenu de ce dossier dans un sous-domaine ou dossier séparé de l'application (pas dans le public_html de l'app).
+Les pages légales (mentions, confidentialité, conditions, droits, cookies...) sont des pages à part.
+Pour remplir les [À compléter] : remplacez config-legal.js par celui que vous avez rempli pour l'application.
